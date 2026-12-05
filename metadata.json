@@ -1,0 +1,6 @@
+{
+  "name": "edge-e2ee-sync",
+  "description": "Production-ready End-to-End Encrypted (AES-256-GCM) real-time room synchronization library and authenticated WebSocket relay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1 @@
+﻿{"name":"edge-e2ee-sync","version":"0.1.0","description":"Zero-dependency encrypted real-time state sync client using Web Crypto API","main":"dist/index.js","types":"dist/index.d.ts","scripts":{"build":"tsc"},"devDependencies":{"typescript":"^5.6.0"}}
